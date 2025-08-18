@@ -83,10 +83,7 @@
         <a class="hover:text-cyan-600 dark:hover:text-cyan-300" href="#hobbies">Hobbies</a>
         <a class="hover:text-cyan-600 dark:hover:text-cyan-300" href="#contact">Contact</a>
       </nav>
-      <div class="ml-3 flex items-center gap-2">
-        <button id="themeToggle" class="focus-ring rounded-xl px-3 py-1.5 text-sm border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800">🌙/☀️</button>
-        <a href="#contact" class="hidden sm:inline-flex focus-ring rounded-xl px-3 py-1.5 text-sm bg-cyan-600 text-white hover:bg-cyan-500">Get in touch</a>
-      </div>
+      <!-- Removed theme toggle and "Get in touch" -->
     </div>
   </header>
 
@@ -108,27 +105,33 @@
             <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">LOINC</span>
             <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">RxNorm</span>
             <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">EHR</span>
-            <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">TF‑IDF / BOW</span>
-            <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">MIMIC‑III</span>
-            <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">STARR‑OMOP</span>
+            <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">TF-IDF / BOW</span>
+            <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">MIMIC-III</span>
+            <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">STARR-OMOP</span>
           </div>
 
           <div class="flex flex-wrap items-center gap-3">
             <a href="#experience" class="focus-ring inline-flex items-center gap-2 rounded-xl px-4 py-2 bg-cyan-600 text-white hover:bg-cyan-500">View my work <span aria-hidden>→</span></a>
             <a href="https://www.linkedin.com/in/yikecocowang/" target="_blank" rel="noopener" class="focus-ring inline-flex items-center gap-2 rounded-xl px-4 py-2 border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800">LinkedIn</a>
-            <!-- Update the resume link target after hosting -->
+            <!-- Resume link remains as placeholder -->
             <a href="#" class="focus-ring inline-flex items-center gap-2 rounded-xl px-4 py-2 border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Download PDF resume" title="Add your hosted PDF link here">Download CV (PDF)</a>
           </div>
         </div>
         <div class="md:col-span-1">
-          <!-- Placeholder avatar card -->
+          <!-- Avatar card with fixed image behavior -->
           <div class="reveal rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-sm">
-            <img src="yike.PNG" alt="Yike (Coco) Wang" class="aspect-square rounded-2xl object-cover">
+            <div class="aspect-square rounded-2xl overflow-hidden">
+              <img
+                src="yike.PNG"
+                alt="Yike (Coco) Wang"
+                class="w-full h-full block object-cover object-[50%_20%]"
+              />
+            </div>
             <div class="mt-4 space-y-1 text-sm">
               <div class="flex items-center justify-between"><span class="text-slate-500">Based in</span><span>Palo Alto, CA</span></div>
               <div class="flex items-center justify-between"><span class="text-slate-500">Email</span><button id="copyEmail" class="underline hover:no-underline">yikewang@stanford.edu</button></div>
-              <div class="flex items-center justify-between"><span class="text-slate-500">Phone</span><a class="underline hover:no-underline" href="tel:+16503086110">+1 (650) 308‑6110</a></div>
-              <div class="flex items-center justify-between"><span class="text-slate-500">Last updated</span><span>Aug 10, 2025</span></div>
+              <div class="flex items-center justify-between"><span class="text-slate-500">Phone</span><a class="underline hover:no-underline" href="tel:+16503086110">+1 (650) 308-6110</a></div>
+              <div class="flex items-center justify-between"><span class="text-slate-500">Last updated</span><span>Aug 10, 2025</span></div>
             </div>
           </div>
         </div>
@@ -160,13 +163,13 @@
           <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
             <div class="flex flex-wrap items-baseline gap-2">
               <h3 class="font-semibold">Clinical Research Coordinator — Stanford Medicine (Hsing Lab)</h3>
-              <span class="text-xs px-2 py-1 rounded-full bg-cyan-100 text-cyan-700 dark:bg-cyan-900/40 dark:text-cyan-300">Nov 2024 – Present · Stanford, CA</span>
+              <span class="text-xs px-2 py-1 rounded-full bg-cyan-100 text-cyan-700 dark:bg-cyan-900/40 dark:text-cyan-300">Nov 2024 – Present · Stanford, CA</span>
             </div>
             <ul class="mt-3 list-disc ps-5 space-y-1 text-slate-700 dark:text-slate-300">
-              <li>Designed and implemented clinical data annotation workflows for colonoscopy quality metrics, mapping observations to <abbr title="Systematized Nomenclature of Medicine—Clinical Terms">SNOMED CT</abbr> and ICD‑10; reduced annotation churn by ~40%.</li>
-              <li>Authored SOPs and trained a multidisciplinary team of 4 annotators; embedded QA checkpoints for single‑pass compliance.</li>
-              <li>Partnered with ML engineers and PMs to translate documentation requirements into data‑model and annotation specifications.</li>
-              <li>Coordinated a multi‑country case‑control biobank launch (logistics, kit distribution, multi‑site operations) under standardized protocols.</li>
+              <li>Designed and implemented clinical data annotation workflows for colonoscopy quality metrics, mapping observations to <abbr title="Systematized Nomenclature of Medicine—Clinical Terms">SNOMED CT</abbr> and ICD-10; reduced annotation churn by ~40%.</li>
+              <li>Authored SOPs and trained a multidisciplinary team of 4 annotators; embedded QA checkpoints for single-pass compliance.</li>
+              <li>Partnered with ML engineers and PMs to translate documentation requirements into data-model and annotation specifications.</li>
+              <li>Coordinated a multi-country case-control biobank launch (logistics, kit distribution, multi-site operations) under standardized protocols.</li>
             </ul>
           </div>
         </li>
@@ -176,11 +179,11 @@
           <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
             <div class="flex flex-wrap items-baseline gap-2">
               <h3 class="font-semibold">Biostatistician — Stanford Quantitative Sciences Unit (Han Lab)</h3>
-              <span class="text-xs px-2 py-1 rounded-full bg-cyan-100 text-cyan-700 dark:bg-cyan-900/40 dark:text-cyan-300">Feb 2025 – Present · Stanford, CA</span>
+              <span class="text-xs px-2 py-1 rounded-full bg-cyan-100 text-cyan-700 dark:bg-cyan-900/40 dark:text-cyan-300">Feb 2025 – Present · Stanford, CA</span>
             </div>
             <ul class="mt-3 list-disc ps-5 space-y-1 text-slate-700 dark:text-slate-300">
               <li>Retrospective study of secondary primary lung cancer (SPLC) using Stanford Cancer Registry and Stanford Health datasets.</li>
-              <li>Led cohort derivation/validation across multiple sources; performed EDA on incidence years, follow‑up length, and MRN‑based stratification.</li>
+              <li>Led cohort derivation/validation across multiple sources; performed EDA on incidence years, follow-up length, and MRN-based stratification.</li>
               <li>Built cohort visualization diagrams to support presentations and downstream analysis planning.</li>
             </ul>
           </div>
@@ -191,12 +194,12 @@
           <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
             <div class="flex flex-wrap items-baseline gap-2">
               <h3 class="font-semibold">Graduate Researcher — Stanford School of Medicine (Ladabaum Lab)</h3>
-              <span class="text-xs px-2 py-1 rounded-full bg-cyan-100 text-cyan-700 dark:bg-cyan-900/40 dark:text-cyan-300">Jul 2024 – Present · Stanford, CA</span>
+              <span class="text-xs px-2 py-1 rounded-full bg-cyan-100 text-cyan-700 dark:bg-cyan-900/40 dark:text-cyan-300">Jul 2024 – Present · Stanford, CA</span>
             </div>
             <ul class="mt-3 list-disc ps-5 space-y-1 text-slate-700 dark:text-slate-300">
               <li>Evaluated colonoscopy quality via lesion metrics (ADR, AADR, SSLDR, ASSLDR) across screening vs diagnostic indications for >36k procedures.</li>
-              <li>Found significantly lower ADR for diagnostic colonoscopies (23.6%) vs first‑time screening (39.0%; RR 0.61 [0.57–0.64]); DDW 2025 abstract accepted.</li>
-              <li>Conducted subgroup analyses by prior screening history (e.g., stool test/colonoscopy; up‑to‑date vs not up‑to‑date); manuscript in preparation.</li>
+              <li>Found significantly lower ADR for diagnostic colonoscopies (23.6%) vs first-time screening (39.0%; RR 0.61 [0.57–0.64]); DDW 2025 abstract accepted.</li>
+              <li>Conducted subgroup analyses by prior screening history (e.g., stool test/colonoscopy; up-to-date vs not up-to-date); manuscript in preparation.</li>
             </ul>
           </div>
         </li>
@@ -206,7 +209,7 @@
           <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
             <div class="flex flex-wrap items-baseline gap-2">
               <h3 class="font-semibold">Graduate Associate — Stanford Office of Postdoctoral Affairs</h3>
-              <span class="text-xs px-2 py-1 rounded-full bg-cyan-100 text-cyan-700 dark:bg-cyan-900/40 dark:text-cyan-300">May – Dec 2024 · Stanford, CA</span>
+              <span class="text-xs px-2 py-1 rounded-full bg-cyan-100 text-cyan-700 dark:bg-cyan-900/40 dark:text-cyan-300">May – Dec 2024 · Stanford, CA</span>
             </div>
             <ul class="mt-3 list-disc ps-5 space-y-1 text-slate-700 dark:text-slate-300">
               <li>Analyzed postdoc career outcomes across sectors, career types, and job functions via data linkage (office records, social media, web).</li>
@@ -219,8 +222,8 @@
           <span class="absolute -start-3.5 mt-1.5 flex h-7 w-7 items-center justify-center rounded-full bg-slate-200 dark:bg-slate-800">2022</span>
           <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
             <div class="flex flex-wrap items-baseline gap-2">
-              <h3 class="font-semibold">Teaching Assistant — DKU BIOL 201 (Cell & Molecular Biology) & BIOL 202 (Genetics & Evolution)</h3>
-              <span class="text-xs px-2 py-1 rounded-full bg-cyan-100 text-cyan-700 dark:bg-cyan-900/40 dark:text-cyan-300">Mar – Sep 2022 · Kunshan, China</span>
+              <h3 class="font-semibold">Teaching Assistant — DKU BIOL 201 (Cell & Molecular Biology) & BIOL 202 (Genetics & Evolution)</h3>
+              <span class="text-xs px-2 py-1 rounded-full bg-cyan-100 text-cyan-700 dark:bg-cyan-900/40 dark:text-cyan-300">Mar – Sep 2022 · Kunshan, China</span>
             </div>
             <ul class="mt-3 list-disc ps-5 space-y-1 text-slate-700 dark:text-slate-300">
               <li>Prepared materials, ran demos, and supported lab logistics for international cohorts.</li>
@@ -233,7 +236,7 @@
           <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
             <div class="flex flex-wrap items-baseline gap-2">
               <h3 class="font-semibold">Student Worker — DKU Global Health Research Center</h3>
-              <span class="text-xs px-2 py-1 rounded-full bg-cyan-100 text-cyan-700 dark:bg-cyan-900/40 dark:text-cyan-300">Dec 2020 – May 2023 · Kunshan, China</span>
+              <span class="text-xs px-2 py-1 rounded-full bg-cyan-100 text-cyan-700 dark:bg-cyan-900/40 dark:text-cyan-300">Dec 2020 – May 2023 · Kunshan, China</span>
             </div>
             <ul class="mt-3 list-disc ps-5 space-y-1 text-slate-700 dark:text-slate-300">
               <li>Published weekly health summaries; authored a manuscript on depression prevalence among LGBTQ+ individuals (800 reads).</li>
@@ -250,8 +253,8 @@
               <span class="text-xs px-2 py-1 rounded-full bg-cyan-100 text-cyan-700 dark:bg-cyan-900/40 dark:text-cyan-300">Multiple rotations</span>
             </div>
             <ul class="mt-3 list-disc ps-5 space-y-1 text-slate-700 dark:text-slate-300">
-              <li>Supported infectious disease prevention/control checks and environmental COVID‑19 inspections.</li>
-              <li>Assisted conferences for 20 community hospitals and co‑organized a week‑long health media campaign.</li>
+              <li>Supported infectious disease prevention/control checks and environmental COVID-19 inspections.</li>
+              <li>Assisted conferences for 20 community hospitals and co-organized a week-long health media campaign.</li>
               <li>Neurology outpatient support and patient guidance.</li>
             </ul>
           </div>
@@ -267,13 +270,13 @@
       <div class="grid md:grid-cols-2 gap-6">
         <article class="reveal rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
           <h3 class="font-semibold">Clinical AI Prototypes</h3>
-          <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Rapid, code‑first experiments; code available on request.</p>
+          <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Rapid, code-first experiments; code available on request.</p>
           <ul class="mt-3 list-disc ps-5 space-y-1 text-slate-700 dark:text-slate-300 text-sm">
-            <li>Queried STARR‑OMOP with SQL; analyzed patient cohorts in R.</li>
-            <li>Built ICU sepsis cohort from MIMIC‑III using rule‑based labeling (SIRS, infection, shock).</li>
+            <li>Queried STARR-OMOP with SQL; analyzed patient cohorts in R.</li>
+            <li>Built ICU sepsis cohort from MIMIC-III using rule-based labeling (SIRS, infection, shock).</li>
             <li>Engineered features and trained classifiers (logistic regression / random forest) for early septic shock prediction.</li>
-            <li>Applied TF‑IDF and bag‑of‑words to discharge notes for infection classification via NLP.</li>
-            <li>Used sliding time‑windows to model longitudinal risk of shock onset with AUROC comparison.</li>
+            <li>Applied TF-IDF and bag-of-words to discharge notes for infection classification via NLP.</li>
+            <li>Used sliding time-windows to model longitudinal risk of shock onset with AUROC comparison.</li>
           </ul>
         </article>
         <article class="reveal rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
@@ -281,7 +284,7 @@
           <ul class="mt-3 list-disc ps-5 space-y-1 text-slate-700 dark:text-slate-300 text-sm">
             <li>Assessed regional inequities in cancer prevention policy across 28 provinces in China; coastal provinces outperformed inland regions.</li>
             <li>Systematic review of infectious disease risks among construction workers; identified sanitation/nutrition as primary risk factors.</li>
-            <li>Analyzed out‑of‑pocket burden for childhood cancer; low insurance contribution increased family financial load.</li>
+            <li>Analyzed out-of-pocket burden for childhood cancer; low insurance contribution increased family financial load.</li>
           </ul>
         </article>
       </div>
@@ -292,14 +295,14 @@
   <section id="presentations" class="py-16 md:py-20">
     <div class="max-w-6xl mx-auto px-4">
       <h2 class="text-2xl md:text-3xl font-bold tracking-tight mb-6">Presentations</h2>
-      <div class="grid md:grid-cols-2 gap-6">
+    <div class="grid md:grid-cols-2 gap-6">
         <a class="reveal block rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 hover:border-cyan-300 dark:hover:border-cyan-700" href="https://eposters.ddw.org/698ab61e278e3181" target="_blank" rel="noopener">
           <h3 class="font-semibold">Lesion Detection Rates: Diagnostic vs Screening/Surveillance Colonoscopy</h3>
-          <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Digestive Disease Week (DDW) — <time datetime="2025-05-04">May 4, 2025</time> — San Diego, USA</p>
+          <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Digestive Disease Week (DDW) — <time datetime="2025-05-04">May 4, 2025</time> — San Diego, USA</p>
         </a>
         <a class="reveal block rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 hover:border-cyan-300 dark:hover:border-cyan-700" href="https://apha.confex.com/apha/2023/meetingapp.cgi/Paper/524386" target="_blank" rel="noopener">
           <h3 class="font-semibold">Geographical Disparities in Cancer Prevention & Treatment Policies (China)</h3>
-          <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">American Public Health Association (APHA) — <time datetime="2023-11-13">Nov 13, 2023</time> — Atlanta, USA</p>
+          <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">American Public Health Association (APHA) — <time datetime="2023-11-13">Nov 13, 2023</time> — Atlanta, USA</p>
         </a>
       </div>
     </div>
@@ -312,12 +315,12 @@
       <div class="grid md:grid-cols-2 gap-6">
         <div class="reveal rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
           <h3 class="font-semibold">Stanford University — M.S. Epidemiology & Clinical Research</h3>
-          <p class="text-sm text-slate-700 dark:text-slate-300">Stanford, CA — Graduated June 2025 • GPA 4.0/4.0</p>
+          <p class="text-sm text-slate-700 dark:text-slate-300">Stanford, CA — Graduated June 2025 • GPA 4.0/4.0</p>
           <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Coursework: Data Science for Medicine, Epidemiological & Clinical Research Methods, Healthcare Systems Design.</p>
         </div>
         <div class="reveal rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
           <h3 class="font-semibold">Duke Kunshan University & Duke University — Dual B.S.</h3>
-          <p class="text-sm text-slate-700 dark:text-slate-300">Kunshan, China & Durham, NC — Graduated June 2023 • GPA 3.83/4.0 • Dean’s List with Distinction (Top 10%)</p>
+          <p class="text-sm text-slate-700 dark:text-slate-300">Kunshan, China & Durham, NC — Graduated June 2023 • GPA 3.83/4.0 • Dean’s List with Distinction (Top 10%)</p>
           <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Majors: Global Health; Biology (DKU) • Interdisciplinary Studies: Global Health; Biology (Duke).</p>
         </div>
       </div>
@@ -342,7 +345,7 @@
             <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800">LOINC</span>
             <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800">RxNorm</span>
             <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800">EHR Data</span>
-            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800">NLP (TF‑IDF, BOW)</span>
+            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800">NLP (TF-IDF, BOW)</span>
           </div>
         </div>
         <div class="reveal rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
@@ -398,7 +401,7 @@
             <span>🔗</span> <span class="font-medium">linkedin.com/in/yikecocowang</span>
           </a>
           <a class="focus-ring flex items-center gap-2 rounded-xl border border-slate-300 dark:border-slate-700 px-4 py-3 hover:bg-slate-100 dark:hover:bg-slate-800" href="tel:+16503086110" aria-label="Call Coco">
-            <span>📱</span> <span class="font-medium">+1 (650) 308‑6110</span>
+            <span>📱</span> <span class="font-medium">+1 (650) 308-6110</span>
           </a>
           <a class="focus-ring flex items-center gap-2 rounded-xl border border-slate-300 dark:border-slate-700 px-4 py-3 hover:bg-slate-100 dark:hover:bg-slate-800" href="#" aria-label="Download CV" title="Add your hosted PDF link here">
             <span>📄</span> <span class="font-medium">Download CV (PDF)</span>
@@ -411,22 +414,6 @@
 
   <!-- Scripts -->
   <script>
-    // Theme toggle with localStorage
-    const themeToggle = document.getElementById('themeToggle');
-    const root = document.documentElement;
-    function setTheme(dark) {
-      if (dark) {
-        root.classList.add('dark');
-        localStorage.setItem('theme', 'dark');
-      } else {
-        root.classList.remove('dark');
-        localStorage.setItem('theme', 'light');
-      }
-    }
-    // Initialize theme
-    setTheme(localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches));
-    themeToggle.addEventListener('click', () => setTheme(!root.classList.contains('dark')));
-
     // Copy email
     const copyEmail = document.getElementById('copyEmail');
     copyEmail.addEventListener('click', async () => {
